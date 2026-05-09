@@ -1,0 +1,7 @@
+python -m streamlit run app/app.py     #run dashboard
+
+python src/data_cleaning.py            #run data_cleaning
+
+python src/analysis.py                 #run analysis
+
+python src/model.py                    #run model
